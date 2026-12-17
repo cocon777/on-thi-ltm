@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14263b">
+  <meta name="description" content="Ôn trắc nghiệm Lập trình mạng theo chương và thi thử có hẹn giờ.">
+  <title>Ôn thi Lập trình mạng</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="questions.js"></script>
+  <script defer src="knowledge.js"></script>
+  <script defer src="word-import.js"></script>
+  <script defer src="import-ui.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Đến nội dung chính</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+        <div><strong>Lập trình mạng</strong><span>Ôn thi trắc nghiệm</span></div>
+      </div>
+      <nav class="mode-nav" aria-label="Chế độ học">
+        <button type="button" data-mode="knowledge">Ôn kiến thức</button>
+        <button type="button" data-mode="practice">Ôn luyện</button>
+        <button type="button" data-mode="exam" id="exam-tab">Thi thử</button>
+        <button type="button" id="open-import">Nhập đề Word</button>
+      </nav>
+    </div>
+  </header>
+  <main class="workspace" id="main-content" tabindex="-1"></main>
+  <dialog id="confirm-dialog" aria-labelledby="confirm-title" aria-describedby="confirm-text">
+    <form method="dialog">
+      <h2 id="confirm-title"></h2>
+      <p id="confirm-text"></p>
+      <div class="dialog-actions">
+        <button type="submit" class="button secondary" value="cancel" autofocus>Quay lại</button>
+        <button type="submit" class="button primary" value="confirm" id="confirm-action"></button>
+      </div>
+    </form>
+  </dialog>
+  <dialog id="word-dialog" aria-labelledby="word-dialog-title">
+    <div class="word-dialog-head">
+      <h2 id="word-dialog-title">Nhập đề Word</h2>
+      <button class="button secondary" type="button" id="close-import">Đóng</button>
+    </div>
+    <div id="word-dialog-content"></div>
+  </dialog>
+  <noscript>Hãy bật JavaScript trong trình duyệt để làm bài.</noscript>
+</body>
+</html>
